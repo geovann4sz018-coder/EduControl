@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduControl - Gestão de Advertências</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-icon">EC</span><div><strong>EduControl</strong><small>Gestão Escolar</small></div></div>
+      <nav>
+        <button class="nav-btn active" data-page="dashboard">🏠 <span>Dashboard</span></button>
+        <button class="nav-btn" data-page="alunos">👨‍🎓 <span>Alunos</span></button>
+        <button class="nav-btn" data-page="advertencias">⚠️ <span>Advertências</span></button>
+        <button class="nav-btn" data-page="responsaveis">👨‍👩‍👧 <span>Responsáveis</span></button>
+        <button class="nav-btn" data-page="configuracoes">⚙️ <span>Configurações</span></button>
+      </nav>
+      <div class="sidebar-footer">Protótipo interativo<br><span>Modelagem de Sistemas</span></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="mobile-title"><strong>EduControl</strong></div>
+        <div class="search-wrap">🔎 <input id="globalSearch" type="search" placeholder="Pesquisar aluno, CPF ou motivo..."></div>
+        <div class="top-actions"><button id="themeToggle" class="icon-btn" title="Alternar tema">🌙</button><div class="user">👩‍💻 <span>Administrador</span></div></div>
+      </header>
+
+      <section id="dashboard" class="page active">
+        <div class="page-head"><div><h1>Olá! 👋</h1><p>Confira o resumo da gestão escolar.</p></div><button class="primary" data-open="studentModal">+ Novo aluno</button></div>
+        <div class="stats">
+          <div class="stat"><span class="stat-icon">👨‍🎓</span><div><small>Total de alunos</small><strong id="statStudents">0</strong></div></div>
+          <div class="stat"><span class="stat-icon warning">⚠️</span><div><small>Advertências</small><strong id="statWarnings">0</strong></div></div>
+          <div class="stat"><span class="stat-icon danger">📅</span><div><small>Este mês</small><strong id="statMonth">0</strong></div></div>
+          <div class="stat"><span class="stat-icon success">👨‍👩‍👧</span><div><small>Responsáveis</small><strong id="statGuardians">0</strong></div></div>
+        </div>
+        <div class="grid-2">
+          <div class="card"><div class="card-head"><h2>Últimas advertências</h2><button class="text-btn" data-page="advertencias">Ver todas</button></div><div id="recentWarnings" class="list"></div></div>
+          <div class="card"><div class="card-head"><h2>Alunos recentes</h2><button class="text-btn" data-page="alunos">Ver alunos</button></div><div id="recentStudents" class="list"></div></div>
+        </div>
+      </section>
+
+      <section id="alunos" class="page">
+        <div class="page-head"><div><h1>Alunos</h1><p>Cadastre, consulte e gerencie os alunos.</p></div><button class="primary" data-open="studentModal">+ Novo aluno</button></div>
+        <div class="toolbar"><input id="studentSearch" class="field" placeholder="🔎 Pesquisar por nome ou CPF..."><select id="classFilter" class="field"><option value="">Todas as turmas</option></select></div>
+        <div class="card table-card"><table><thead><tr><th>Aluno</th><th>CPF</th><th>Turma</th><th>Advertências</th><th>Responsável</th><th>Ações</th></tr></thead><tbody id="studentsTable"></tbody></table></div>
+      </section>
+
+      <section id="advertencias" class="page">
+        <div class="page-head"><div><h1>Advertências</h1><p>Registre e acompanhe ocorrências disciplinares.</p></div><button class="primary" data-open="warningModal">+ Nova advertência</button></div>
+        <div class="toolbar"><input id="warningSearch" class="field" placeholder="🔎 Pesquisar aluno ou motivo..."><select id="severityFilter" class="field"><option value="">Todos os tipos</option><option>Leve</option><option>Média</option><option>Grave</option></select></div>
+        <div class="card table-card"><table><thead><tr><th>Aluno</th><th>Data</th><th>Motivo</th><th>Tipo</th><th>Descrição</th><th>Ações</th></tr></thead><tbody id="warningsTable"></tbody></table></div>
+      </section>
+
+      <section id="responsaveis" class="page">
+        <div class="page-head"><div><h1>Responsáveis</h1><p>Contatos dos responsáveis pelos alunos.</p></div></div>
+        <div id="guardiansGrid" class="guardian-grid"></div>
+      </section>
+
+      <section id="configuracoes" class="page">
+        <div class="page-head"><div><h1>Configurações</h1><p>Personalize a aparência do EduControl.</p></div></div>
+        <div class="settings-card card">
+          <h2>Aparência</h2>
+          <div class="setting-row"><div><strong>Modo escuro</strong><small>Altera o tema visual do sistema.</small></div><label class="switch"><input id="darkMode" type="checkbox"><span></span></label></div>
+          <div class="setting-row"><div><strong>Cor principal</strong><small>Escolha a cor dos botões e destaques.</small></div><input id="accentColor" type="color" value="#4f46e5"></div>
+          <div class="setting-row"><div><strong>Cor da barra de pesquisa</strong><small>Personalize o campo de pesquisa.</small></div><input id="searchColor" type="color" value="#f1f5f9"></div>
+          <button id="resetSettings" class="secondary">Restaurar padrão</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="studentModal" class="modal"><div class="modal-box"><button class="close" data-close>×</button><h2 id="studentModalTitle">Novo aluno</h2>
+    <form id="studentForm"><input type="hidden" id="studentId"><label>Nome completo<input id="studentName" required></label><label>CPF<input id="studentCpf" required placeholder="000.000.000-00"></label><label>Turma<input id="studentClass" required placeholder="Ex.: 2º Desenvolvimento de Sistemas"></label><label>Responsável<input id="studentGuardian" required></label><label>Telefone / WhatsApp<input id="studentPhone" required placeholder="(61) 99999-9999"></label><div class="form-actions"><button type="button" class="secondary" data-close>Cancelar</button><button class="primary">Salvar aluno</button></div></form>
+  </div></div>
+
+  <div id="warningModal" class="modal"><div class="modal-box"><button class="close" data-close>×</button><h2>Nova advertência</h2>
+    <form id="warningForm"><label>Aluno<select id="warningStudent" required></select></label><label>Data<input id="warningDate" type="date" required></label><label>Motivo<input id="warningReason" required placeholder="Ex.: Atraso, comportamento..."></label><label>Tipo<select id="warningSeverity" required><option>Leve</option><option>Média</option><option>Grave</option></select></label><label>Descrição<textarea id="warningDescription" rows="4" required></textarea></label><div class="form-actions"><button type="button" class="secondary" data-close>Cancelar</button><button class="primary">Registrar advertência</button></div></form>
+  </div></div>
+
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
