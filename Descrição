@@ -1,0 +1,23 @@
+# EduControl
+
+## Desafio — Criando uma UX/UI ruim (Bad UI)
+
+Nesta etapa do projeto, foi criada uma versão propositalmente ruim da interface do EduControl, aplicando características de **Bad UI/UX**.
+
+O objetivo foi demonstrar como escolhas inadequadas de design podem prejudicar a experiência do usuário.
+
+Foram aplicados elementos como:
+
+* Cores exageradas e pouco harmoniosas;
+* Tipografia inadequada;
+* Organização confusa dos elementos;
+* Botões e componentes pouco intuitivos;
+* Falta de hierarquia visual;
+* Excesso de elementos na interface;
+* Dificuldade para encontrar algumas informações.
+
+A proposta do desafio foi comparar uma interface bem organizada com uma interface propositalmente ruim, mostrando a importância dos princípios de **UX e UI** para criar sistemas mais claros, intuitivos e agradáveis de utilizar.
+
+### Objetivo
+
+Demonstrar, na prática, como uma interface mal planejada pode dificultar a navegação e a compreensão do sistema, reforçando a importância de uma boa experiência do usuário.
