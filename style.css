@@ -1,1 +1,376 @@
 *{box-sizing:border-box} :root{--accent:#4f46e5;--search:#f1f5f9;--bg:#f6f7fb;--card:#fff;--text:#172033;--muted:#64748b;--border:#e5e7eb;--sidebar:#fff} body.dark{--bg:#111827;--card:#1f2937;--text:#f8fafc;--muted:#aab4c4;--border:#374151;--sidebar:#18212f;--search:#273244} body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--text);transition:.2s}.app{display:flex;min-height:100vh}.sidebar{width:250px;background:var(--sidebar);border-right:1px solid var(--border);padding:22px 14px;display:flex;flex-direction:column;position:fixed;height:100vh;z-index:5}.brand{display:flex;gap:11px;align-items:center;padding:4px 10px 28px}.brand-icon{background:var(--accent);color:#fff;border-radius:10px;padding:10px;font-weight:800}.brand strong{display:block}.brand small{color:var(--muted);font-size:11px}nav{display:grid;gap:7px}.nav-btn{border:0;background:transparent;color:var(--muted);padding:12px 13px;border-radius:9px;text-align:left;font-size:14px;cursor:pointer}.nav-btn:hover,.nav-btn.active{background:color-mix(in srgb,var(--accent) 10%,transparent);color:var(--accent);font-weight:700}.sidebar-footer{margin-top:auto;color:var(--muted);font-size:11px;line-height:1.5;padding:10px}.main{margin-left:250px;width:calc(100% - 250px)}.topbar{height:70px;background:var(--card);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 30px;gap:20px}.search-wrap{width:min(480px,55%);background:var(--search);border-radius:10px;padding:10px 13px;color:var(--muted)}.search-wrap input{border:0;outline:0;background:transparent;width:90%;color:var(--text)}.top-actions{display:flex;align-items:center;gap:15px}.icon-btn{border:1px solid var(--border);background:var(--card);padding:9px;border-radius:8px;cursor:pointer}.user{font-size:13px}.mobile-title{display:none}.page{display:none;padding:32px}.page.active{display:block}.page-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px}.page-head h1{margin:0 0 6px;font-size:27px}.page-head p{margin:0;color:var(--muted)}button{font-family:inherit}.primary,.secondary,.text-btn{border:0;border-radius:8px;padding:11px 16px;cursor:pointer;font-weight:700}.primary{background:var(--accent);color:white}.secondary{background:var(--search);color:var(--text)}.text-btn{background:none;color:var(--accent);padding:5px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:20px}.stat,.card{background:var(--card);border:1px solid var(--border);border-radius:12px}.stat{padding:20px;display:flex;align-items:center;gap:14px}.stat-icon{font-size:23px;background:#eef2ff;padding:12px;border-radius:10px}.stat-icon.warning{background:#fff7ed}.stat-icon.danger{background:#fef2f2}.stat-icon.success{background:#ecfdf5}.stat small{display:block;color:var(--muted);margin-bottom:4px}.stat strong{font-size:25px}.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.card-head{padding:18px 20px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center}.card-head h2{font-size:16px;margin:0}.list{padding:8px 20px}.list-item{display:flex;justify-content:space-between;gap:10px;padding:13px 0;border-bottom:1px solid var(--border)}.list-item:last-child{border:0}.list-item strong{font-size:13px}.muted{color:var(--muted);font-size:12px}.toolbar{display:flex;gap:10px;margin-bottom:16px}.field{border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:8px;padding:11px 13px;outline:none}.toolbar .field:first-child{flex:1}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:14px 15px;border-bottom:1px solid var(--border);font-size:13px}th{color:var(--muted);font-size:12px;background:var(--search)}td strong{display:block}.badge{display:inline-block;border-radius:20px;padding:5px 9px;font-size:11px;font-weight:700}.badge.leve{background:#ecfdf5;color:#047857}.badge.média{background:#fff7ed;color:#c2410c}.badge.grave{background:#fef2f2;color:#b91c1c}.actions{display:flex;gap:5px}.small-btn{border:1px solid var(--border);background:var(--card);border-radius:6px;padding:6px;cursor:pointer}.guardian-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.guardian{padding:20px}.guardian .avatar{width:42px;height:42px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:800}.guardian-head{display:flex;align-items:center;gap:12px}.guardian h3{margin:0;font-size:15px}.guardian p{margin:4px 0;color:var(--muted);font-size:12px}.wa{display:block;text-align:center;margin-top:16px;background:#16a34a;color:white;padding:9px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:700}.settings-card{max-width:700px;padding:22px}.settings-card h2{margin-top:0}.setting-row{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid var(--border)}.setting-row small{display:block;color:var(--muted);margin-top:5px}.setting-row input[type=color]{width:50px;height:35px;border:0;background:none}.switch{position:relative;width:48px;height:26px}.switch input{display:none}.switch span{position:absolute;inset:0;background:#cbd5e1;border-radius:20px;cursor:pointer}.switch span:before{content:"";position:absolute;width:20px;height:20px;left:3px;top:3px;background:white;border-radius:50%;transition:.2s}.switch input:checked+span{background:var(--accent)}.switch input:checked+span:before{transform:translateX(22px)}.modal{display:none;position:fixed;inset:0;background:#0008;z-index:20;align-items:center;justify-content:center;padding:20px}.modal.open{display:flex}.modal-box{width:min(520px,100%);background:var(--card);border-radius:14px;padding:25px;position:relative;max-height:90vh;overflow:auto}.modal-box h2{margin-top:0}.close{position:absolute;right:16px;top:13px;border:0;background:none;color:var(--muted);font-size:26px;cursor:pointer}.modal label{display:block;font-size:13px;font-weight:700;margin:13px 0}.modal input,.modal select,.modal textarea{display:block;width:100%;margin-top:6px;border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:8px;padding:11px;font:inherit}.form-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:20px}.toast{position:fixed;bottom:25px;right:25px;background:#111827;color:#fff;padding:13px 17px;border-radius:9px;opacity:0;transform:translateY(10px);transition:.2s;z-index:30}.toast.show{opacity:1;transform:none}@media(max-width:900px){.sidebar{width:72px}.brand div,.nav-btn span,.sidebar-footer{display:none}.brand{justify-content:center}.nav-btn{text-align:center;font-size:19px}.main{margin-left:72px;width:calc(100% - 72px)}.stats{grid-template-columns:repeat(2,1fr)}.grid-2{grid-template-columns:1fr}.guardian-grid{grid-template-columns:repeat(2,1fr)}.topbar{padding:0 18px}.user span{display:none}}@media(max-width:600px){.page{padding:20px 14px}.topbar{height:62px}.mobile-title{display:block}.search-wrap{display:none}.stats,.guardian-grid{grid-template-columns:1fr}.page-head{align-items:flex-start;gap:10px}.page-head .primary{white-space:nowrap}.table-card{overflow:auto}.table-card table{min-width:760px}.toolbar{flex-direction:column}}
+
+/* ================================
+   EDUCONTROL - BAD UI
+   Interface propositalmente ruim
+   ================================ */
+
+body {
+    font-family: "Comic Sans MS", cursive !important;
+    background: #ffff00 !important;
+    color: #ff0000 !important;
+}
+
+.sidebar {
+    background: #ff00ff !important;
+    border-right: 8px dashed #00ff00 !important;
+}
+
+.sidebar a,
+.nav-item {
+    color: #0000ff !important;
+    font-size: 13px !important;
+    margin: 18px 0 !important;
+    transform: rotate(-2deg);
+}
+
+.sidebar a:hover,
+.nav-item:hover {
+    background: #00ff00 !important;
+    color: #ff0000 !important;
+}
+
+header,
+.topbar {
+    background: #00ffff !important;
+    border-bottom: 8px dotted #ff0000 !important;
+}
+
+input,
+select,
+textarea {
+    background: #ff8800 !important;
+    color: #0000ff !important;
+    border: 5px solid #ff0000 !important;
+    border-radius: 0 !important;
+    font-family: "Comic Sans MS", cursive !important;
+}
+
+button {
+    background: #ff0000 !important;
+    color: #ffff00 !important;
+    border: 6px double #0000ff !important;
+    border-radius: 0 !important;
+    font-family: "Comic Sans MS", cursive !important;
+    font-weight: bold !important;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00ff00 !important;
+    color: #ff00ff !important;
+    transform: rotate(5deg) scale(1.1);
+}
+
+.card,
+.stat-card,
+.panel,
+.table-container,
+.modal-box {
+    background: #ffffff !important;
+    color: #ff0000 !important;
+    border: 7px dotted #ff00ff !important;
+    border-radius: 0 !important;
+    box-shadow: 15px 15px 0 #0000ff !important;
+    margin: 25px !important;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Comic Sans MS", cursive !important;
+    color: #ff0000 !important;
+    text-shadow: 4px 4px #00ffff !important;
+    transform: rotate(-2deg);
+}
+
+p,
+span,
+label {
+    color: #0000ff !important;
+}
+
+table {
+    border: 6px solid #ff0000 !important;
+}
+
+th {
+    background: #00ff00 !important;
+    color: #ff0000 !important;
+    font-size: 18px !important;
+}
+
+td {
+    background: #ff8800 !important;
+    color: #0000ff !important;
+    border: 4px dotted #ff00ff !important;
+}
+
+.badge,
+.status,
+.tag {
+    border-radius: 0 !important;
+    border: 4px solid #0000ff !important;
+    background: #ffff00 !important;
+    color: #ff0000 !important;
+}
+
+.search,
+.search-box {
+    background: #ff00ff !important;
+    border: 8px solid #00ff00 !important;
+}
+
+* {
+    transition: none !important;
+}
+
+/* ==========================================
+   EDUCONTROL - ULTRA BAD UI 🤢
+   NÃO USAR EM PRODUÇÃO
+   ========================================== */
+
+/* Página */
+html {
+    cursor: crosshair !important;
+}
+
+body {
+    font-family: "Comic Sans MS", cursive !important;
+    background: repeating-linear-gradient(
+        45deg,
+        #ffff00,
+        #ffff00 20px,
+        #ff00ff 20px,
+        #ff00ff 40px
+    ) !important;
+    color: #ff0000 !important;
+    overflow-x: hidden !important;
+}
+
+/* Tudo muito apertado e desalinhado */
+* {
+    box-sizing: border-box !important;
+    transition: none !important;
+    animation: none !important;
+}
+
+/* Sidebar horrível */
+.sidebar {
+    background: #00ff00 !important;
+    border-right: 15px double #ff0000 !important;
+    width: 190px !important;
+}
+
+.sidebar a,
+.nav-item {
+    display: block !important;
+    color: #ff0000 !important;
+    background: #ffff00 !important;
+    border: 5px dotted #0000ff !important;
+    padding: 3px !important;
+    margin: 25px 2px !important;
+    font-size: 11px !important;
+    transform: rotate(3deg) !important;
+}
+
+.sidebar a:nth-child(even),
+.nav-item:nth-child(even) {
+    transform: rotate(-5deg) !important;
+}
+
+.sidebar a:hover,
+.nav-item:hover {
+    background: #ff00ff !important;
+    color: #00ffff !important;
+}
+
+/* Cabeçalho */
+header,
+.topbar {
+    background: #ff00ff !important;
+    border-bottom: 12px dashed #00ff00 !important;
+    transform: rotate(-1deg) !important;
+}
+
+header h1,
+.topbar h1 {
+    font-size: 34px !important;
+    letter-spacing: 8px !important;
+    text-transform: uppercase !important;
+}
+
+/* Títulos */
+h1,
+h2,
+h3 {
+    color: #ff0000 !important;
+    background: #00ffff !important;
+    border: 6px dotted #ff00ff !important;
+    padding: 5px !important;
+    text-shadow: 5px 5px #ffff00 !important;
+    transform: rotate(2deg) !important;
+}
+
+/* Textos */
+p,
+span,
+label {
+    color: #0000ff !important;
+    font-size: 13px !important;
+    line-height: 0.9 !important;
+}
+
+/* Inputs */
+input,
+select,
+textarea {
+    background: #ff8800 !important;
+    color: #0000ff !important;
+    border: 7px solid #ff0000 !important;
+    border-radius: 0 !important;
+    padding: 3px !important;
+    font-family: "Comic Sans MS", cursive !important;
+    font-size: 12px !important;
+    outline: 6px dotted #00ff00 !important;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    background: #00ff00 !important;
+    color: #ff00ff !important;
+    transform: rotate(4deg) !important;
+}
+
+/* Botões absurdos */
+button {
+    background: #ff0000 !important;
+    color: #ffff00 !important;
+    border: 8px double #0000ff !important;
+    border-radius: 0 !important;
+    padding: 4px !important;
+    margin: 10px !important;
+    font-family: "Comic Sans MS", cursive !important;
+    font-size: 11px !important;
+    font-weight: bold !important;
+}
+
+button:hover {
+    background: #00ff00 !important;
+    color: #ff00ff !important;
+    transform: rotate(12deg) scale(1.2) !important;
+}
+
+/* Cards */
+.card,
+.stat-card,
+.panel,
+.table-container,
+.modal-box {
+    background: #ffffff !important;
+    color: #ff0000 !important;
+    border: 10px dotted #ff00ff !important;
+    border-radius: 0 !important;
+    box-shadow: 20px 20px 0 #0000ff !important;
+    margin: 35px !important;
+    padding: 8px !important;
+    transform: rotate(1deg) !important;
+}
+
+.card:nth-child(even),
+.stat-card:nth-child(even) {
+    transform: rotate(-3deg) !important;
+}
+
+/* Tabela */
+table {
+    width: 100% !important;
+    border-collapse: separate !important;
+    border-spacing: 10px !important;
+    border: 8px solid #ff0000 !important;
+    background: #00ffff !important;
+}
+
+th {
+    background: #00ff00 !important;
+    color: #ff0000 !important;
+    font-size: 20px !important;
+    border: 5px solid #0000ff !important;
+    transform: rotate(-2deg) !important;
+}
+
+td {
+    background: #ff8800 !important;
+    color: #0000ff !important;
+    border: 5px dotted #ff00ff !important;
+    padding: 2px !important;
+    font-size: 11px !important;
+}
+
+/* Busca */
+.search,
+.search-box {
+    background: #ff00ff !important;
+    border: 10px dashed #00ff00 !important;
+    padding: 3px !important;
+    transform: rotate(-2deg) !important;
+}
+
+.search input,
+.search-box input {
+    background: #ffff00 !important;
+    color: #ff0000 !important;
+}
+
+/* Badges */
+.badge,
+.status,
+.tag {
+    border-radius: 0 !important;
+    border: 5px solid #0000ff !important;
+    background: #ffff00 !important;
+    color: #ff0000 !important;
+    padding: 2px !important;
+    font-size: 10px !important;
+}
+
+/* Links */
+a {
+    color: #ff0000 !important;
+    text-decoration: underline !important;
+    font-weight: bold !important;
+}
+
+a:hover {
+    color: #00ff00 !important;
+    background: #0000ff !important;
+}
+
+/* Modal */
+.modal,
+.modal-box {
+    border: 15px double #ff0000 !important;
+    box-shadow: 30px 30px 0 #00ff00 !important;
+    transform: rotate(3deg) !important;
+}
+
+/* Scrollbar horrível */
+::-webkit-scrollbar {
+    width: 25px !important;
+}
+
+::-webkit-scrollbar-track {
+    background: #ff00ff !important;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #00ff00 !important;
+    border: 5px solid #ff0000 !important;
+}
+
+/* Seleção de texto */
+::selection {
+    background: #0000ff !important;
+    color: #ffff00 !important;
+}
